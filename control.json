@@ -1,6 +1,6 @@
 {
   "maintenance": {
-    "enabled": false,
+    "enabled": true,
     "message": "TRON Makro bakımda. Lütfen daha sonra tekrar deneyin."
   }
 }
